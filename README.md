@@ -23,7 +23,7 @@
 
 📫 Connect With Me  
 - 💼 [LinkedIn](https://www.linkedin.com/in/iqbal-hingorjo-aab10536a/)
-- 🌐 [Portfolio Website](https://hingorjo.github.io/)
+- 🌐 [Portfolio Website](hingorjo.github.io/iqbalkhan/)
 - 📧 Email: hingorjoiqbal123@gmail.com 
 
 ---
