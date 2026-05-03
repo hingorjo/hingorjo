@@ -1,7 +1,7 @@
 # Hi there 👋, I'm Iqbal Hingorjo  
 
 🚀 Passionate about `Web Development, Programming, and Emerging Technologies`  
-🎓 Currently in my 6th semester of university, working on projects that combine creativity with real-world impact.  
+🎓 Currently in my 7th semester of university, working on projects that combine creativity with real-world impact.  
 
 ---
 👨‍💻 About Me  
