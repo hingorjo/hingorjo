@@ -51,8 +51,10 @@
 ### GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hingorjo&show_icons=true&theme=tokyonight&hide_border=true" alt="Iqbal's GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hingorjo&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hingorjo&theme=tokyonight" alt="GitHub activity summary">
+  <br>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hingorjo&theme=tokyonight" alt="GitHub stats">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hingorjo&theme=tokyonight" alt="Most used languages">
 </div>
 
 ---
